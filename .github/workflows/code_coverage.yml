@@ -85,7 +85,7 @@ jobs:
 
       - name: Upload coverage reports to Codecov.io
         # codecov/codecov-action v5.5.5
-        uses: codecov/codecov-action@fb8b3582c8e4def4969c97caa2f19720cb33a72f
+        uses: codecov/codecov-action@84b928902c8a96b3233d9019a0c1384c2a593d32
         # Dependabot PRs do not receive Actions secrets, so CODECOV_TOKEN is
         # empty and Codecov rejects the upload on the protected branch. Keep
         # the upload strict for everyone else.
